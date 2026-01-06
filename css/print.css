@@ -3,6 +3,13 @@ body {font-family: Arial, Helvetica,sans-serif;}
 #container {
 	width:960px;
 	margin:0 auto;
+	
+}
+
+@media print {
+	body {
+		border: 10px solid red;
+	}
 }
 
 #sidebar {

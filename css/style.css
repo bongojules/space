@@ -29,23 +29,56 @@
 ------------------------------------------------------------
 */
 
-body {height:100%;margin:0px; padding:0px; background:transparent url(../images/bg.jpg) repeat-y fixed center center; font-family: Arial, Helvetica,sans-serif;}
+body {
+	height:100%;
+	margin:0px; 
+	padding:0px; 
+	background:transparent url(../images/bg.jpg) repeat-y fixed center center; 
+	font-family: Arial, Helvetica,sans-serif;
+	font-size: 16px;
+}
 
 #container {
-	width:960px;
+	width:1040px;
 	margin:0 auto;
 	-webkit-text-size-adjust: none;
 	-webkit-font-smoothing: antialiased;
+/*	overflow: auto;
+	border: 1px solid red;*/
 }
 
 #content {
 	float:right;
-	width:698px;
+	width:688px;
 	position:relative;
 	margin:0px;
-	padding:0px 0px 30px 20px;
+	padding:0px 30px 300px 40px;
 	/*text-align:justify;*/
 	margin-bottom: 0px;
+	/*border: 1px solid green;*/
+}
+
+#sidebar {
+	width:211px;
+	float:left;
+	padding:30px 20px 0px 20px;
+	/*border: 1px solid blue;*/
+}
+
+h1 {
+	/*background: url(../images/gray-trans.png) no-repeat;*/
+	height: auto;
+	/* width:369px; */
+	width: max-content;
+	left: -54px;
+	position:relative;
+	padding: 5px 38px 5px 34px;
+	font-size:25px;
+	color:white;
+	text-shadow:1px 1px #444;
+	margin-bottom:30px;
+	margin-top:35px;
+	letter-spacing: -1px;
 }
 
 #content p {
@@ -54,20 +87,11 @@ body {height:100%;margin:0px; padding:0px; background:transparent url(../images/
 
 #content li {
 	line-height: 20px;
+	margin-bottom: 10px;
 }
 
 #content ul {
 	padding-left: 20px;
-}
-
-#content h1 {
-	background-color: #555!important;
-}
-
-.web-address {
-	font-size: 17px;
-	border-bottom: 1px solid;
-	color: #555;
 }
 
 a {
@@ -93,11 +117,7 @@ li {
 |                         Sidebar styles
 ------------------------------------------------------------
 */
-#sidebar {
-	width:212px;
-	float:left;
-	padding:30px 20px 0px 10px;
-}
+
 
 .fixed {
 	position:fixed;
@@ -106,7 +126,7 @@ li {
 #frame {
 	background: #fff;
 	border: 1px solid #cfcfcf;
-	width:171px;
+	width:150px;
 	margin:18px 0px 0px 0px;
 	padding:15px;
 }
@@ -223,20 +243,7 @@ li {
 ------------------------------------------------------------
 */
 
-h1 {
-	background: url(../images/gray-trans.png) no-repeat;
-	height:35px;
-	width:369px;
-	left:-34px;
-	position:relative;
-	padding:5px 0px 0px 34px;
-	font-size:25px;
-	color:white;
-	text-shadow:1px 1px #444;
-	margin-bottom:30px;
-	margin-top:35px;
-	letter-spacing: -1px;
-}
+
 
 .my-name {
 	color: #222;
@@ -257,37 +264,40 @@ h1 {
 	/*text-decoration: underline;*/
 }
 
-.blue {
-	background-color: #35D1E4;
+
+
+.first {
+	background-color: #283593;
 }
-.orange {
-	background-color: #E4B535;
+.second {
+	background-color: #283593;
 }
-.lime {
-	background-color: #A5D146;
+.third {
+	background-color: #283593;
 }
-.purple {
-	background-color: #BF52D7;
+.fourth {
+	background-color: #283593;
 }
-.pink {
-	background-color: #ee7b8e;
+.fifth {
+	background-color: #283593;
 }
+
+
+
 .red { background: url(../images/red-trans.png) no-repeat; }
 
 hr {
 	border:0 none;
 	border-bottom:3px dashed #999;
+	margin-top: 20px;
+	margin-bottom: 19px;
 }
 
 h2 {
 	font-size: 23px;
 	line-height: 28px;
-}
-
-h2 small {
-	text-transform:uppercase;
-	font-size:14px;
-	color:#999;
+	font-weight: bold;
+	margin-bottom: 0;
 }
 
 h3 {
@@ -295,25 +305,58 @@ h3 {
 	margin:0px 0px 17px 0px;
 }
 
+p {
+	margin-top: 0;
+	margin-bottom: 30px;
+}
+
+ul {
+	margin-top: 0;
+	margin-bottom: 30px;
+}
+
+
+
+h2 .url {
+	font-weight: normal;
+	line-height: normal;
+	font-size: 16px;
+}
+
+.subtitle {
+	text-transform:uppercase;
+	font-size:14px;
+	color:#999;	
+	margin-bottom: 10px;
+}
+
+.education-title {
+	margin-bottom: 0;
+}
+
 .position {
-	margin:-19px 0px 0px 0px;
 	text-transform:uppercase;
 	font-size:15px;
 	color:#333;
+	margin-bottom: 17px;
 }
 
-.floatleft {
+.skills {
 	float:left;
 	overflow:hidden;
-	margin:0px 30px 0px 0px;
-	width: 202px;
+	margin:0px 45px 0px 0px;
+	width: 199px;
 }
 
-.floatleft ul {
+.skills:last-child {
+	margin-right: 0;
+}
+
+.skills ul {
 	margin:0px 0 20px;
 }
 
-#content .floatleft ul li.double {
+#content .skills ul li.double {
 	line-height: 22px;
 	margin-bottom: 6px;
 }
@@ -337,7 +380,7 @@ h3 {
 */
 
 
-@media screen and (max-width: 980px) {
+@media screen and (max-width: 1060px) {
 	body {
 		background: none;
 	}
@@ -378,6 +421,7 @@ h3 {
 		padding: 5px;
 		border: none;
 		width: 13%;
+		min-width: 100px;
 	}
 
 	#details {
@@ -391,9 +435,10 @@ h3 {
 		margin:0 25px 15px 0;
 	}
 
-	h2 small {
-		display: block;
+	h1 {
+		left: -33px;
 	}
+
 
 	.my-name {
 		width: auto;
@@ -421,10 +466,6 @@ h3 {
 	}
 	#details li {
 		width: 100%;
-	}
-	#content h1 {
-		width: 100%;
-		padding-right: 20px;
 	}
 
 
